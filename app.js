@@ -362,7 +362,7 @@ document.querySelectorAll("[data-lightbox]").forEach(bindLightboxTrigger);
 function closeLightbox() {
   if (!lightbox || lightbox.hidden) return;
   lightbox.hidden = true;
-  lightboxImg.src = "";
+  lightboxImg.removeAttribute("src");
 }
 
 if (lightboxClose) lightboxClose.addEventListener("click", closeLightbox);
