@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zerui Gong (Zay) | Media, Journalism &amp; Visual Culture Archive</title>
+  <meta name="description" content="Personal portfolio of Zerui Gong (Zay): news reporting, editorial interviews, the DORO visual culture archive on RedNote, film, and media research." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Fairchild-inspired vertical colour index bar on desktop -->
+  <aside class="palette-rail" aria-label="Section colour index">
+    <a href="#top" class="swatch" data-section="top" style="--swatch:#D92D20" title="Intro"></a>
+    <a href="#work" class="swatch" data-section="work" style="--swatch:#C89B54" title="Selected Work"></a>
+    <a href="#archive" class="swatch" data-section="archive" style="--swatch:#2B5B84" title="DORO Archive"></a>
+    <a href="#about" class="swatch" data-section="about" style="--swatch:#2F6B4F" title="About"></a>
+    <a href="#cv" class="swatch" data-section="cv" style="--swatch:#1C1C1C" title="Curriculum Vitae"></a>
+  </aside>
+
+  <!-- Minimalist centred header (inspired by Hugo Zbor & reduciano) -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand-mark">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>ZERUI GONG</span>
+        <span class="brand-aka">/ ZAY</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#work">Selected Work</a>
+        <a href="#archive">DORO Archive</a>
+        <a href="#about">About</a>
+        <a href="#cv">CV</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-meta">
+        <span class="live-clock" id="melbourneClock">MELBOURNE · --:--</span>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+      <a href="#work">Selected Work</a>
+      <a href="#archive">DORO Archive</a>
+      <a href="#about">About</a>
+      <a href="#cv">Curriculum Vitae</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero section-observe" data-section="top">
+      <div class="container">
+        <div class="hero-kicker reveal">
+          <span class="mono-tag">ISSUE 01 · 2026</span>
+          <span class="mono-tag">MELBOURNE, AUSTRALIA</span>
+          <span class="mono-tag">ARCHIVE · TRANSLATE · CIRCULATE</span>
+        </div>
+
+        <h1 class="hero-title reveal">
+          <span class="line-mask"><span class="line-inner">Zerui Gong <em>(Zay)</em></span></span>
+          <span class="line-mask"><span class="line-inner">Reporting, visual archives,</span></span>
+          <span class="line-mask"><span class="line-inner">and bilingual media practice.</span></span>
+        </h1>
+
+        <div class="hero-grid reveal">
+          <p class="hero-lead">
+            Final year Bachelor of Media Communication student at Monash University, graduating in June 2027. I report stories across Chinese and English platforms, run the visual culture archive DORO on RedNote, and write, direct, and edit narrative and research projects.
+          </p>
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">Explore Selected Work</a>
+            <a href="#cv" class="btn btn-ghost">Curriculum Vitae</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Max Durante-inspired kinetic editorial marquee -->
+      <div class="marquee-band" aria-label="Publications, organisations, and cities">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span>JIANGSU LEGAL DAILY</span><span class="sep">•</span>
+            <span>LION MEDIA GROUP</span><span class="sep">•</span>
+            <span>DORO ON REDNOTE</span><span class="sep">•</span>
+            <span>XINHUA BOOKSTORE HEAD OFFICE</span><span class="sep">•</span>
+            <span>MONASH UNIVERSITY</span><span class="sep">•</span>
+            <span>SHANGHAI HAOMI NETWORK</span><span class="sep">•</span>
+            <span>MELBOURNE</span><span class="sep">•</span>
+            <span>BEIJING</span><span class="sep">•</span>
+            <span>SHANGHAI</span><span class="sep">•</span>
+            <span>XUZHOU</span><span class="sep">•</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>JIANGSU LEGAL DAILY</span><span class="sep">•</span>
+            <span>LION MEDIA GROUP</span><span class="sep">•</span>
+            <span>DORO ON REDNOTE</span><span class="sep">•</span>
+            <span>XINHUA BOOKSTORE HEAD OFFICE</span><span class="sep">•</span>
+            <span>MONASH UNIVERSITY</span><span class="sep">•</span>
+            <span>SHANGHAI HAOMI NETWORK</span><span class="sep">•</span>
+            <span>MELBOURNE</span><span class="sep">•</span>
+            <span>BEIJING</span><span class="sep">•</span>
+            <span>SHANGHAI</span><span class="sep">•</span>
+            <span>XUZHOU</span><span class="sep">•</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hugo Zbor-inspired full-width visual strip -->
+      <div class="visual-strip reveal" aria-label="Visual preview strip of selected projects">
+        <button class="strip-item" data-open-project="news" type="button">
+          <img src="assets/news_feb.jpg" alt="Jiangsu Legal Daily front-section news report clipping" loading="eager" />
+          <span class="strip-caption">01 · In Print</span>
+        </button>
+        <button class="strip-item" data-open-project="interviews" type="button">
+          <img src="assets/lmg_frydenberg.jpg" alt="Josh Frydenberg at the Melbourne book launch of A Grateful Son" loading="eager" />
+          <span class="strip-caption">02 · Who Gets Heard</span>
+        </button>
+        <button class="strip-item" data-open-project="doro" type="button">
+          <img src="assets/col_v3.jpg" alt="DORO visual culture archive collage cover" loading="eager" />
+          <span class="strip-caption">03 · DORO Archive</span>
+        </button>
+        <button class="strip-item" data-open-project="refraction" type="button">
+          <img src="assets/ref_title_hq.jpg" alt="Still frame from the short film Refraction" loading="eager" />
+          <span class="strip-caption">04 · Refraction</span>
+        </button>
+        <button class="strip-item" data-open-project="happyend" type="button">
+          <img src="assets/ve_s1.jpg" alt="Opening slide from the Happyend video essay" loading="eager" />
+          <span class="strip-caption">05 · Happyend</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Selected Work Index -->
+    <section class="section work-section section-observe" id="work" data-section="work">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">01 / SELECTED WORK</p>
+            <h2 class="section-title">Journalism, editorial production, film, and research.</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by discipline">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true" type="button">All (6)</button>
+            <button class="filter-btn" data-filter="journalism" role="tab" aria-selected="false" type="button">Journalism &amp; Editorial</button>
+            <button class="filter-btn" data-filter="archive" role="tab" aria-selected="false" type="button">Archive</button>
+            <button class="filter-btn" data-filter="film" role="tab" aria-selected="false" type="button">Film &amp; Essay</button>
+            <button class="filter-btn" data-filter="research" role="tab" aria-selected="false" type="button">Research</button>
+          </div>
+        </div>
+
+        <div class="project-grid" id="projectGrid">
+          <!-- Project 1: News Reporting -->
+          <article class="project-card reveal" data-category="journalism" data-accent="#D92D20" data-project="news">
+            <div class="card-media">
+              <img src="assets/news_feb.jpg" alt="Jiangsu Legal Daily published report on migrant worker wage recovery" loading="lazy" />
+              <span class="card-index">01</span>
+              <span class="card-badge">In Print · 2026</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span>Jiangsu Legal Daily</span>
+                <span>News Reporting</span>
+              </div>
+              <h3 class="card-title">In Print: Two Published Legal Reports</h3>
+              <p class="card-desc">
+                Reported and published two articles in Jiangsu Legal Daily during my internship at the Quanshan District Bureau of Justice, covering a 7 million yuan wage recovery for over 370 migrant workers and legal education in schools.
+              </p>
+              <div class="card-footer">
+                <span class="card-role">Correspondent · Xuzhou</span>
+                <button class="card-cta" data-open-project="news" type="button">Read case study &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Editorial Interviews & Platforms -->
+          <article class="project-card reveal" data-category="journalism" data-accent="#E85D2A" data-project="interviews">
+            <div class="card-media">
+              <img src="assets/lmg_frydenberg.jpg" alt="Melbourne launch of Josh Frydenberg's book A Grateful Son" loading="lazy" />
+              <span class="card-index">02</span>
+              <span class="card-badge">Editorial · 2025 to Present</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span>Lion Media Group · Xinhua · Haomi</span>
+                <span>Interviews &amp; Platforms</span>
+              </div>
+              <h3 class="card-title">Who Gets Heard: Field Reporting &amp; Platforms</h3>
+              <p class="card-desc">
+                Three editorial roles built around talking to people: interviewing and covering local events in Melbourne including former Australian Treasurer Josh Frydenberg's book launch, hosting livestreams in Beijing, and launching GoGlobal in Shanghai.
+              </p>
+              <div class="card-footer">
+                <span class="card-role">Editorial Intern · Melbourne</span>
+                <button class="card-cta" data-open-project="interviews" type="button">Read case study &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: DORO Archive -->
+          <article class="project-card reveal" data-category="archive" data-accent="#2B5B84" data-project="doro">
+            <div class="card-media">
+              <img src="assets/col_v3.jpg" alt="DORO visual culture archive cover artwork" loading="lazy" />
+              <span class="card-index">03</span>
+              <span class="card-badge">RedNote · 1.7M+ Views</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span>RedNote (doro_bgn)</span>
+                <span>Visual Culture Archive</span>
+              </div>
+              <h3 class="card-title">DORO: Archive, Translate, Circulate</h3>
+              <p class="card-desc">
+                An independent visual culture archive started in December 2025. Each post takes one overlooked image from art, advertising, design, or internet history, verifies its primary source, and retells the story in Chinese.
+              </p>
+              <div class="card-footer">
+                <span class="card-role">Founder &amp; Editor · Solo</span>
+                <button class="card-cta" data-open-project="doro" type="button">Read case study &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: What Counts as Worth -->
+          <article class="project-card reveal" data-category="research" data-accent="#C89B54" data-project="worth">
+            <div class="card-media card-media-editorial">
+              <div class="editorial-card-art">
+                <span class="editorial-art-code">ATS3222 · RESEARCH PROPOSAL · 2026</span>
+                <p class="editorial-art-quote">"Whether structural valuation is actually transformed or simply repackaged under new revenue sharing rules."</p>
+                <div class="editorial-art-tags">
+                  <span>WNBA 2026 CBA</span>
+                  <span>Document Analysis</span>
+                  <span>Devaluation Theory</span>
+                </div>
+              </div>
+              <span class="card-index">04</span>
+              <span class="card-badge">Research · 2026</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span>Monash University</span>
+                <span>Media &amp; Sports Economics</span>
+              </div>
+              <h3 class="card-title">What Counts as Worth: WNBA Labour Study</h3>
+              <p class="card-desc">
+                A qualitative document analysis proposal examining the WNBA's 2026 Collective Bargaining Agreement, union statements, and sports media coverage through sports economics and sociological devaluation theory.
+              </p>
+              <div class="card-footer">
+                <span class="card-role">Researcher · Melbourne</span>
+                <button class="card-cta" data-open-project="worth" type="button">Read case study &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: Happyend Video Essay -->
+          <article class="project-card reveal" data-category="film" data-accent="#2F6B4F" data-project="happyend">
+            <div class="card-media">
+              <img src="assets/ve_s1.jpg" alt="Happyend video essay title slide" loading="lazy" />
+              <span class="card-index">05</span>
+              <span class="card-badge">Video Essay · 7m 47s</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span>ATS3964 · 2026</span>
+                <span>Criticism &amp; Analysis</span>
+              </div>
+              <h3 class="card-title">Happyend: Masculinity, Belonging &amp; Power</h3>
+              <p class="card-desc">
+                A video essay on Neo Sora's Happyend (2024), framed as a research proposal. Reads how surveillance, Zainichi identity, class, and race shape young men's masculinity inside the same school.
+              </p>
+              <div class="card-footer">
+                <span class="card-role">Writer &amp; Editor</span>
+                <button class="card-cta" data-open-project="happyend" type="button">Read case study &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: Refraction & The Pitch -->
+          <article class="project-card reveal" data-category="film" data-accent="#1C1C1C" data-project="refraction">
+            <div class="card-media">
+              <img src="assets/ref_title_hq.jpg" alt="Still from short film Refraction showing Zay as Zae" loading="lazy" />
+              <span class="card-index">06</span>
+              <span class="card-badge">Short Film · 4m 57s</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span>Narrative Film &amp; Pitch Deck</span>
+                <span>2025</span>
+              </div>
+              <h3 class="card-title">Refraction &amp; The 12-Slide Pitch</h3>
+              <p class="card-desc">
+                A sci-fi interrogation thriller I wrote, directed, and acted in with classmates, paired with the full 12-slide production pitch deck I built in Canva covering logline, characters, storyboard, and shot list.
+              </p>
+              <div class="card-footer">
+                <span class="card-role">Writer, Director, Actor</span>
+                <button class="card-cta" data-open-project="refraction" type="button">Read case study &rarr;</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dedicated DORO Visual Culture Archive Showcase -->
+    <section class="section archive-section section-observe" id="archive" data-section="archive">
+      <div class="container">
+        <div class="archive-header reveal">
+          <div class="archive-title-block">
+            <p class="eyebrow">02 / VISUAL CULTURE ARCHIVE</p>
+            <div class="doro-lockup">
+              <h2 class="section-title">DORO on RedNote</h2>
+              <img src="assets/doro_logo_k.png" alt="DORO emblem" class="doro-mark" />
+            </div>
+            <p class="archive-intro">
+              "Mapping the gaps and corners of culture." Every entry starts with one striking image from design, advertising, cinema, or internet history. I trace the primary source before writing a line, credit the original image maker, and translate the cultural context for Chinese readers.
+            </p>
+          </div>
+          <div class="archive-stats">
+            <div class="stat-tile">
+              <span class="stat-num">1.7M+</span>
+              <span class="stat-label">Cumulative Views</span>
+            </div>
+            <div class="stat-tile">
+              <span class="stat-num">95K+</span>
+              <span class="stat-label">Likes &amp; Saves</span>
+            </div>
+            <div class="stat-tile">
+              <span class="stat-num">941</span>
+              <span class="stat-label">Organic Followers</span>
+            </div>
+            <div class="stat-tile">
+              <span class="stat-num">91+</span>
+              <span class="stat-label">Published Notes</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="archive-notes-grid">
+          <article class="note-card reveal" data-lightbox="assets/01_cover.jpg" data-caption="TIME's Red Border campaign (276,874 views): Fallon turned the magazine's own red border into the advertisement, so the frame stood for editorial authority.">
+            <div class="note-img-wrap">
+              <img src="assets/01_cover.jpg" alt="TIME magazine red border advertising campaign" loading="lazy" />
+            </div>
+            <div class="note-info">
+              <span class="note-metric">276,874 views · Top Views</span>
+              <h4>TIME's Red Border Campaign</h4>
+              <p>Fallon turned the magazine's own red border into the ad, so the frame itself stood for TIME's authority.</p>
+            </div>
+          </article>
+
+          <article class="note-card reveal" data-lightbox="assets/02_inner1.jpg" data-caption="Non-Sign II by Lead Pencil Studio (226,829 views): Billboards fight for attention, so an empty frame at a post-9/11 border becomes the most visible object there.">
+            <div class="note-img-wrap">
+              <img src="assets/02_inner1.jpg" alt="Non-Sign II empty billboard sculpture by Lead Pencil Studio" loading="lazy" />
+            </div>
+            <div class="note-info">
+              <span class="note-metric">226,829 views · Editorial Copy</span>
+              <h4>This Billboard Sells Nothing</h4>
+              <p>Lead Pencil Studio's Non-Sign II: billboards fight for attention, so an empty one at a border becomes the most visible thing there.</p>
+            </div>
+          </article>
+
+          <article class="note-card reveal" data-lightbox="assets/04_cover.jpg" data-caption="The Nautilus Car (144,092 views): Carol Spier designed two drivable cars for The League of Extraordinary Gentlemen (2003); read as character design.">
+            <div class="note-img-wrap">
+              <img src="assets/04_cover.jpg" alt="The Nautilus prop car from The League of Extraordinary Gentlemen" loading="lazy" />
+            </div>
+            <div class="note-info">
+              <span class="note-metric">144,092 views · Prop Design</span>
+              <h4>The Nautilus Prop Car</h4>
+              <p>Carol Spier built two drivable cars for The League of Extraordinary Gentlemen. Ivory bodywork and gold relief mirror Captain Nemo.</p>
+            </div>
+          </article>
+
+          <article class="note-card reveal" data-lightbox="assets/06_cover.jpg" data-caption="Power Posing & Meme Translation (60,270 views): Opens with the 2010 academic paper on power posing, traces the man in the viral photo, and unpacks the remixes.">
+            <div class="note-img-wrap">
+              <img src="assets/06_cover.jpg" alt="Viral standing posture meme photo examined in DORO note" loading="lazy" />
+            </div>
+            <div class="note-info">
+              <span class="note-metric">60,270 views · Meme Translation</span>
+              <h4>Tracing a Viral Meme to Its Source</h4>
+              <p>Opens with the 2010 paper on power posing, follows what happened to the man in the photo, and translates the internet remixes.</p>
+            </div>
+          </article>
+
+          <article class="note-card reveal" data-lightbox="assets/aes_03.jpg" data-caption="Travis Chapman's Absurdist Paintings (46,642 views): Tracking down the self-taught Spokane roofer behind paintings shared everywhere without attribution.">
+            <div class="note-img-wrap">
+              <img src="assets/aes_03.jpg" alt="Absurdist painting by self-taught artist Travis Chapman" loading="lazy" />
+            </div>
+            <div class="note-info">
+              <span class="note-metric">46,642 views · Source Verification</span>
+              <h4>Crediting the Painter Behind the Memes</h4>
+              <p>Finding Travis Chapman, the self-taught Spokane roofer painting at his kitchen table, whose work circulated online without a name.</p>
+            </div>
+          </article>
+
+          <article class="note-card reveal" data-lightbox="assets/cake_01.jpg" data-caption="Purble Place & Early Techno-Optimism (19,150 views): Reading Windows Vista nostalgia through Frutiger Aero and software that felt like a place to wander.">
+            <div class="note-img-wrap">
+              <img src="assets/cake_01.jpg" alt="Purble Place cake game from Windows Vista" loading="lazy" />
+            </div>
+            <div class="note-info">
+              <span class="note-metric">19,150 views · Digital Nostalgia</span>
+              <h4>Purble Place &amp; Techno-Optimism</h4>
+              <p>Starting from the cake game preinstalled on Windows Vista and 7 to read Frutiger Aero and software that felt like a place to wander.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="archive-cta-row reveal">
+          <a href="https://www.xiaohongshu.com/user/profile/68750f83000000001d01657c" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            Visit DORO on RedNote (doro_bgn) &nearr;
+          </a>
+          <span class="mono-note">Every post carries a verified source credit line.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section (inspired by Hugo Zbor & Bastien Cuénot) -->
+    <section class="section about-section section-observe" id="about" data-section="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-portrait-col reveal">
+            <figure class="portrait-frame">
+              <img src="assets/zay_portrait.jpg" alt="Portrait of Zerui Gong (Zay) on the set of Refraction" loading="lazy" />
+              <figcaption>Zerui Gong (Zay) on set for Refraction, 2025</figcaption>
+            </figure>
+            <div class="fact-box">
+              <div class="fact-row">
+                <span class="fact-key">Full Name</span>
+                <span class="fact-val">Zerui Gong (龚泽睿)</span>
+              </div>
+              <div class="fact-row">
+                <span class="fact-key">Based In</span>
+                <span class="fact-val">Melbourne, Australia</span>
+              </div>
+              <div class="fact-row">
+                <span class="fact-key">Hometown</span>
+                <span class="fact-val">Xuzhou, Jiangsu, China</span>
+              </div>
+              <div class="fact-row">
+                <span class="fact-key">Degree</span>
+                <span class="fact-val">Bachelor of Media Communication, Monash University (Jun 2027)</span>
+              </div>
+              <div class="fact-row">
+                <span class="fact-key">Languages</span>
+                <span class="fact-val">Mandarin (Native), English (Fluent, IELTS 7.5), Arabic (Basic)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-copy-col reveal">
+            <p class="eyebrow">03 / ABOUT</p>
+            <h2 class="section-title">Staying true to sources while earning attention.</h2>
+            <div class="about-prose">
+              <p>
+                I grew up wanting to know where images, stories, and claims actually come from. Online, everything reaches readers at the same flat volume, and unverified captions often travel faster than checked reporting. My work sits in that gap: tracking down primary sources, asking direct questions in interviews, and translating cultural or technical material so readers outside the original context can follow it.
+              </p>
+              <p>
+                In 2022 I started by interviewing engineers at a stormwater technology company in Hefei to write plain-language articles on sponge-city infrastructure. In 2023 I translated notarial documents in Xuzhou, and in early 2024 I spent a month in Bali teaching basic Chinese and English to junior high school students.
+              </p>
+              <p>
+                Since starting my Bachelor of Media Communication at Monash University in October 2024, I have interned in newsrooms and media teams across Shanghai, Beijing, Xuzhou, and Melbourne. Two of my legal news reports appeared in Jiangsu Legal Daily in 2026, and I currently work as a Content Editorial Intern at Lion Media Group in Melbourne.
+              </p>
+            </div>
+            <blockquote class="editorial-quote">
+              "The person asking shapes what the other person says from the way the question is worded."
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curriculum Vitae Section (inspired by Bastien Cuénot) -->
+    <section class="section cv-section section-observe" id="cv" data-section="cv">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">04 / CURRICULUM VITAE</p>
+            <h2 class="section-title">Education, newsroom experience, and publications.</h2>
+          </div>
+          <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+        </div>
+
+        <div class="cv-layout">
+          <!-- Education & Publications -->
+          <div class="cv-block reveal">
+            <h3 class="cv-heading">Education</h3>
+            <div class="cv-row">
+              <div class="cv-date">Oct 2024 to Jun 2027 (Expected)</div>
+              <div class="cv-detail">
+                <h4>Monash University, Melbourne</h4>
+                <p class="cv-sub">Bachelor of Media Communication (A2002)</p>
+                <p class="cv-notes">Relevant coursework: Digital Media and Social Change; Digital Media Policy and Governance; Human-Computer Interaction; Social Media Lab; Developing Research Literacy; Gender, Race and Media Practices.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cv-block reveal">
+            <h3 class="cv-heading">Published Journalism</h3>
+            <div class="cv-row">
+              <div class="cv-date">4 Feb 2026 · Page A02</div>
+              <div class="cv-detail">
+                <h4>
+                  <a href="https://jsfzb.xhby.net/pc/con/202602/04/content_1527735.html" target="_blank" rel="noopener noreferrer">
+                    "Being migrant workers' 'wage guardian': Quanshan recovers 7 million yuan in wages for more than 370 migrant workers" &nearr;
+                  </a>
+                </h4>
+                <p class="cv-sub">Jiangsu Legal Daily · Correspondent (co-written with reporter Jiang Jun)</p>
+              </div>
+            </div>
+            <div class="cv-row">
+              <div class="cv-date">1 Apr 2026 · Page 4</div>
+              <div class="cv-detail">
+                <h4>
+                  <a href="https://jsfzb.xhby.net/pc/con/202604/01/content_1542371.html" target="_blank" rel="noopener noreferrer">
+                    "Quanshan's 'three measures' help legal vice principals take a real role in schools" &nearr;
+                  </a>
+                </h4>
+                <p class="cv-sub">Jiangsu Legal Daily · Correspondent</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cv-block reveal">
+            <h3 class="cv-heading">Media &amp; Professional Experience</h3>
+
+            <div class="cv-row">
+              <div class="cv-date">Nov 2026 to Present</div>
+              <div class="cv-detail">
+                <h4>Content Editorial Intern · Lion Media Group (Shiliu Pty Ltd), Melbourne</h4>
+                <p class="cv-notes">Write and edit articles, social copy, and short-video scripts across WeChat Official Accounts, RedNote, and WeChat Channels for Chinese-speaking readers in Australia. Film, edit, and subtitle local interviews and cover community and media events.</p>
+              </div>
+            </div>
+
+            <div class="cv-row">
+              <div class="cv-date">May 2026 to Jul 2026</div>
+              <div class="cv-detail">
+                <h4>Public Communication Intern · Xuzhou Quanshan Notary Public Office</h4>
+                <p class="cv-notes">Supported public communication, enquiry summaries, and legal education outreach in the Comprehensive Business Division; assisted with digitising notarial archives and redacting personal data.</p>
+              </div>
+            </div>
+
+            <div class="cv-row">
+              <div class="cv-date">Feb 2026 to May 2026</div>
+              <div class="cv-detail">
+                <h4>News Information Collection &amp; Editing Intern · Quanshan District Bureau of Justice, Xuzhou</h4>
+                <p class="cv-notes">Contributed to feature-report planning and audience data analysis for district legal services; reported and published two articles in Jiangsu Legal Daily.</p>
+              </div>
+            </div>
+
+            <div class="cv-row">
+              <div class="cv-date">Dec 2025 to Feb 2026</div>
+              <div class="cv-detail">
+                <h4>New Media Content Operations Intern · Xin Hua Hu Lian Electronic Commerce Co., Ltd. (Xinhua Bookstore Head Office), Beijing</h4>
+                <p class="cv-notes">Supported the head office's digital media transition across content planning, video shooting and editing, poster and graphic design, and livestream assisting.</p>
+              </div>
+            </div>
+
+            <div class="cv-row">
+              <div class="cv-date">Jun 2025 to Jul 2025</div>
+              <div class="cv-detail">
+                <h4>Video Editing and Platform Operation Intern · Shanghai Haomi Network Technology Co., Ltd. (OMNI / CHUHAIGO Department), Shanghai</h4>
+                <p class="cv-notes">Researched overseas markets, handled short-video editing, colour grading, and subtitling, and launched the GoGlobal WeChat Channels account from scratch, pushing several weekday videos past 10,000 views.</p>
+              </div>
+            </div>
+
+            <div class="cv-row">
+              <div class="cv-date">Jul 2024 to Sep 2024</div>
+              <div class="cv-detail">
+                <h4>Teaching Assistant · Xuzhou New Oriental International Education &amp; Training Centre</h4>
+                <p class="cv-notes">Supported bilingual exam-preparation classes through lesson setup, speaking-practice materials, homework feedback, and progress tracking.</p>
+              </div>
+            </div>
+
+            <div class="cv-row">
+              <div class="cv-date">Jul 2023 to Aug 2023</div>
+              <div class="cv-detail">
+                <h4>Translation &amp; WeChat Operations Intern · Xuzhou Quanshan Notary Public Office</h4>
+                <p class="cv-notes">Translated and proofread foreign-related notarial documents and managed the office's WeChat Official Account.</p>
+              </div>
+            </div>
+
+            <div class="cv-row">
+              <div class="cv-date">Jun 2022 to Jul 2022</div>
+              <div class="cv-detail">
+                <h4>WeChat Official Account Operator &amp; Content Writer · Hefei CAS Zhongke Rainwater Technology Co., Ltd.</h4>
+                <p class="cv-notes">Built and managed the company WeChat account, interviewed engineers to write accessible explainers on sponge-city technology, photographed field sites, and created infographics.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cv-block reveal">
+            <h3 class="cv-heading">Volunteer &amp; Skills</h3>
+            <div class="cv-row">
+              <div class="cv-date">Jan 2024 to Feb 2024</div>
+              <div class="cv-detail">
+                <h4>Volunteer Bilingual Teacher · Bali, Indonesia</h4>
+                <p class="cv-notes">Independently designed lessons and taught basic Chinese and English to local junior high school students over a one-month placement.</p>
+              </div>
+            </div>
+            <div class="cv-row">
+              <div class="cv-date">Tools &amp; Languages</div>
+              <div class="cv-detail">
+                <p class="cv-notes"><strong>Production:</strong> Adobe Premiere Pro, CapCut, Figma, Canva, Xiumi; short-video editing, colour grading, subtitling, photography, and multi-platform publishing (WeChat Official Accounts, WeChat Channels, RedNote).</p>
+                <p class="cv-notes"><strong>Languages:</strong> Chinese (Native), English (Fluent, IELTS 7.5), Arabic (Basic); Chinese and English legal and editorial translation.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-top reveal">
+        <div>
+          <p class="eyebrow">05 / CONTACT</p>
+          <h2 class="footer-title">Available for editorial, reporting, and postgraduate enquiries.</h2>
+        </div>
+        <div class="footer-links">
+          <a href="mailto:itszay0708@gmail.com" class="footer-email">itszay0708@gmail.com</a>
+          <div class="footer-socials">
+            <a href="https://www.xiaohongshu.com/user/profile/68750f83000000001d01657c" target="_blank" rel="noopener noreferrer">RedNote (DORO) &nearr;</a>
+            <a href="https://jsfzb.xhby.net/pc/con/202602/04/content_1527735.html" target="_blank" rel="noopener noreferrer">Jiangsu Legal Daily &nearr;</a>
+            <a href="https://github.com/keikiii0708-ai" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Zerui Gong (Zay) · Bachelor of Media Communication, Monash University</span>
+        <span>Melbourne, Australia · Updated December 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Case Study Drawer / Modal -->
+  <div class="drawer-backdrop" id="projectDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <span class="mono-tag" id="drawerKicker">CASE STUDY</span>
+        <button class="drawer-close" id="drawerClose" type="button" aria-label="Close case study">Close &times;</button>
+      </div>
+      <div class="drawer-content" id="drawerContent"></div>
+    </div>
+  </div>
+
+  <!-- Lightbox for full-size archival images & newspaper clippings -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close image viewer">&times;</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
