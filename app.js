@@ -2,11 +2,11 @@ const PROJECTS = {
   news: {
     kicker: "01 / NEWS REPORTING · IN PRINT",
     title: "In Print: Jiangsu Legal Daily",
-    subtitle: "Two published news reports written during my news information collection and editing internship at the Quanshan District Bureau of Justice in Xuzhou (February to May 2026).",
+    subtitle: "Three published news reports from Xuzhou in 2026. The first two were written during my news information collection and editing internship at the Quanshan District Bureau of Justice (February to May 2026).",
     meta: [
       { label: "Publication", value: "Jiangsu Legal Daily" },
       { label: "Role", value: "Correspondent" },
-      { label: "Dates", value: "4 Feb & 1 Apr 2026" },
+      { label: "Dates", value: "Feb, Apr & Dec 2026" },
       { label: "Location", value: "Xuzhou, China" }
     ],
     body: `
@@ -14,15 +14,19 @@ const PROJECTS = {
       <p>Published on 4 February 2026 (Page A02), co-written with reporter Jiang Jun. When a contractor's funding chain broke in October 2025, more than 370 migrant workers were left owed over 7 million yuan and work halted on site. The report traces how the district legal aid centre, courts, and partner agencies moved from same-day case intake and mediation through judicial confirmation and enforcement to full wage disbursement in early January 2026.</p>
       <h4>2. Legal vice principals in local schools</h4>
       <p>Published on 1 April 2026 (Page 4) as sole correspondent. Reports on Quanshan District's "three measures" programme to move legal vice principals from nominal appointments into active campus governance, combining tailored classes for different age groups, regular on-campus office hours, and school-family mediation.</p>
+      <h4>3. Rule of law work supporting rural revitalisation</h4>
+      <p>Published on 16 December 2026 (Page 4) under the kicker "Finding the right starting point, playing the whole board". Bylined as correspondent, the report looks at how the Quanshan District Bureau of Justice has used legal education, legal services, and legal safeguards to support rural revitalisation this year. It describes Party led study of the law by village and community leaders, targeted legal education campaigns that produced more than 20 short videos and over 200 themed events, and grassroots mediation work. This year the district mediation centre has taken on 142 cases referred by local governance centres and resolved 81 disputes, and the district has trained 1,140 "legal literacy volunteers" to support village legal advisers.</p>
     `,
     galleryClass: "single",
     gallery: [
       { src: "assets/news_feb.jpg", caption: "Jiangsu Legal Daily, 4 February 2026, Page A02: wage recovery report (co-written with reporter Jiang Jun)." },
-      { src: "assets/news_apr.jpg", caption: "Jiangsu Legal Daily, 1 April 2026, Page 4: legal vice principals in local schools." }
+      { src: "assets/news_apr.jpg", caption: "Jiangsu Legal Daily, 1 April 2026, Page 4: legal vice principals in local schools." },
+      { src: "assets/news_dec.jpg", caption: "Jiangsu Legal Daily, 16 December 2026, Page 4: rule of law work supporting rural revitalisation." }
     ],
     links: [
       { label: "Read 4 Feb 2026 article", url: "https://jsfzb.xhby.net/pc/con/202602/04/content_1527735.html" },
-      { label: "Read 1 Apr 2026 article", url: "https://jsfzb.xhby.net/pc/con/202604/01/content_1542371.html" }
+      { label: "Read 1 Apr 2026 article", url: "https://jsfzb.xhby.net/pc/con/202604/01/content_1542371.html" },
+      { label: "Read 16 Dec 2026 article", url: "https://jsfzb.xhby.net/pc/con/202612/16/content_1615029.html" }
     ]
   },
   interviews: {
